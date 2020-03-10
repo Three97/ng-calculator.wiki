@@ -1,0 +1,1 @@
+[Go Home](https://github.com/Three97/ng-calculator/wiki/Home)
